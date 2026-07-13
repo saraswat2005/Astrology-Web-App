@@ -1,6 +1,3 @@
-If you mean a **GitHub README description** for your Astrology Insights project, here is a professional one:
-
----
 
 # 🔮 Astrology Insights
 
