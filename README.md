@@ -43,10 +43,4 @@ Users receive their zodiac sign, personalized compliments, daily predictions, lu
 3. Run `index.html` in any modern web browser.
 4. Enter your personal details and click **Get Prediction**.
 
-## 📸 Preview
 
-A modern astrology-inspired interface with cosmic animations, interactive prediction cards, and personalized horoscope insights.
-
----
-
-This README is suitable for a **college project**, **portfolio**, and **GitHub repository**.
