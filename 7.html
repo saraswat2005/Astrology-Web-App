@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Astrology Insights</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Animated Stars -->
+    <div id="stars"></div>
+
+    <!-- Moon -->
+    <div class="moon"></div>
+
+    <!-- Main Card -->
+
+    <div class="container">
+
+        <h1>
+            🔮 Astrology Insights
+        </h1>
+
+        <p class="subtitle">
+            Discover your cosmic destiny ✨
+        </p>
+
+        <form id="astroform">
+
+            <div class="input-group">
+
+                <label>
+                    <i class="fa-solid fa-user"></i>
+                    First Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter First Name"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>
+                    <i class="fa-solid fa-user"></i>
+                    Surname
+                </label>
+
+                <input
+                    type="text"
+                    id="surname"
+                    placeholder="Enter Surname"
+                    required>
+
+            </div>
+
+            <div class="dob">
+
+                <div class="input-group">
+
+                    <label>
+                        <i class="fa-solid fa-calendar-day"></i>
+                        Day
+                    </label>
+
+                    <input
+                        type="number"
+                        id="day"
+                        min="1"
+                        max="31"
+                        placeholder="DD"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        <i class="fa-solid fa-calendar"></i>
+                        Month
+                    </label>
+
+                    <input
+                        type="number"
+                        id="month"
+                        min="1"
+                        max="12"
+                        placeholder="MM"
+                        required>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>
+                        <i class="fa-solid fa-calendar-days"></i>
+                        Year
+                    </label>
+
+                    <input
+                        type="number"
+                        id="year"
+                        min="1900"
+                        max="2050"
+                        placeholder="YYYY"
+                        required>
+
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn">
+
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                Get Prediction
+
+            </button>
+
+        </form>
+
+        <!-- Tarot Card -->
+
+        <div id="resultCard" class="hidden">
+
+            <h2 id="zodiacIcon">
+                ♈ Aries
+            </h2>
+
+            <hr>
+
+            <p id="result"></p>
+
+            <div class="buttons">
+
+                <button id="downloadBtn">
+
+                    <i class="fa-solid fa-download"></i>
+
+                    Download PDF
+
+                </button>
+
+                <button id="shareBtn">
+
+                    <i class="fa-solid fa-share-nodes"></i>
+
+                    Share
+
+                </button>
+
+                <button id="musicBtn">
+
+                    <i class="fa-solid fa-music"></i>
+
+                    Play Music
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Background Music -->
+
+    <audio id="music" loop>
+
+        <source src="music.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <!-- jsPDF -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
