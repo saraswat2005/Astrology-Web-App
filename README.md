@@ -3,6 +3,8 @@
 
 Astrology Insights is a modern web application that provides personalized astrology predictions based on a user's name and date of birth. The application features a beautiful glassmorphism interface with an animated cosmic background, floating moon, twinkling stars, and interactive tarot-style prediction cards.
 
+Vercel Link - https://astrology-web-app-sigma.vercel.app/
+
 Users receive their zodiac sign, personalized compliments, daily predictions, lucky number, lucky color, lucky gemstone, compatibility sign, moon phase, and practical recommendations. The project also includes PDF download functionality, prediction sharing, background music, and smooth animations to create an engaging user experience.
 
 ## ✨ Features
