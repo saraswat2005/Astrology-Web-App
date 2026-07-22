@@ -29,7 +29,7 @@ Users receive their zodiac sign, personalized compliments, daily predictions, lu
 * 📱 Fully Responsive Design
 * 💎 Glassmorphism User Interface
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies Uses
 
 * HTML5
 * CSS3
